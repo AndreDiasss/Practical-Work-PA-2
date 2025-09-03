@@ -1,0 +1,10 @@
+unnamed package
+pt.isec.pa.chess
+pt.isec.pa.chess.model
+pt.isec.pa.chess.model.command
+pt.isec.pa.chess.model.data
+pt.isec.pa.chess.model.data.pieces
+pt.isec.pa.chess.ui.gui
+pt.isec.pa.chess.ui.gui.callbacks
+pt.isec.pa.chess.ui.gui.components
+pt.isec.pa.chess.ui.gui.handlers
